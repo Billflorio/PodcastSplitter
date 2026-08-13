@@ -1,0 +1,24 @@
+# Python environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# Project files
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.zip
+*.aup3
+script.txt
+reference.json
+filtergraph.txt
+temp_ch_*.wav
+final_edit.wav
